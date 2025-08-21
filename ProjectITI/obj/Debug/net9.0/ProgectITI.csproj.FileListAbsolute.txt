@@ -1,0 +1,14 @@
+D:\ITI Sammer\ProgectITI\ProgectITI\bin\Debug\net9.0\ProgectITI.exe
+D:\ITI Sammer\ProgectITI\ProgectITI\bin\Debug\net9.0\ProgectITI.deps.json
+D:\ITI Sammer\ProgectITI\ProgectITI\bin\Debug\net9.0\ProgectITI.runtimeconfig.json
+D:\ITI Sammer\ProgectITI\ProgectITI\bin\Debug\net9.0\ProgectITI.dll
+D:\ITI Sammer\ProgectITI\ProgectITI\bin\Debug\net9.0\ProgectITI.pdb
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.AssemblyInfoInputs.cache
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.AssemblyInfo.cs
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.csproj.CoreCompileInputs.cache
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.dll
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\refint\ProgectITI.dll
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.pdb
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ProgectITI.genruntimeconfig.cache
+D:\ITI Sammer\ProgectITI\ProgectITI\obj\Debug\net9.0\ref\ProgectITI.dll
